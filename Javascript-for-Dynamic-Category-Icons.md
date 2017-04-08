@@ -1,4 +1,4 @@
-Paste the following into your storefront javascript window (Store Setting > Add Javascript to Storefront) in order to have your storefront groups (categories) appear in the homepage as icons. This also requires the proper CSS. The easiest way to implement is to use the agOnline Simple Theme.
+Paste the script code from below into your storefront javascript window (Store Setting > Add Javascript to Storefront) in order to have your storefront groups (categories) appear in the homepage as icons. This also requires the proper CSS. The easiest way to implement is to use the agOnline Simple Theme.
 
 ```
 <script type="text/javascript">
