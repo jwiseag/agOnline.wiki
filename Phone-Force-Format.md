@@ -9,12 +9,6 @@ FindAndReplace(FindAndReplace(FindAndReplace(FindAndReplace(FindAndReplace(@{Mer
 
 ```
 
-Create a content object and point it at your variable that strips the phone number.
-```
-
-FormatNumber(@{VarMinusPer)},”###-###-####”)
-
-```
 
 FormatNumber reads "." differently and will not create a phone number like "888.888.8888"  to format numbers to have "." you will have to use this qlingo.
 
