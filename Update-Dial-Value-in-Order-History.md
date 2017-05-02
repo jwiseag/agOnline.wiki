@@ -1,6 +1,6 @@
 ```
 
-UPDATE OrderProductDialValue SET DialValue='lcooper'
-WHERE DialID=10073;
+UPDATE OrderProductDialValue SET DialValue='[Insert Dial Value Here]'
+WHERE DialID=[Insert Dial ID Here];
 
 ```
