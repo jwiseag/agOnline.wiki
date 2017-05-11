@@ -1,4 +1,4 @@
-This script will place icons in the center of your home page, representing any active category. It will place a square object, with the category's text at the bottom center.
+This script will place icons in the center of your home page, representing any active category. It will place a square object, with the category's text at the bottom center. You must be using the agOnline Simple Theme for these to format well on screen.
 
 If you want to have an image inside the square object, you simply need to load a .png with the exact same name as the category. For instance, if you create an icon graphic for your Marketing Materials category, the image file must be named "Marketing Materials.png" and must be loaded into the same skin folder as your storefront is using, on the uStore server.
 
