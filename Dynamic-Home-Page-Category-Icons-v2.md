@@ -16,8 +16,7 @@ $(newCell).append ("<div id='categoryList' ></div>")
 $("div>ul.rtUL>.rtLI>div>a").each (function (ind, obj)
 {
   $("#categoryList").append ("<div id='categoryicons'><a href='" + encodeURI($(obj).attr ("href")) + "' style='background-image:" + 
-$("#logo").css ("background-image").replace ("logo.png", encodeURI($(obj).text ()) + ".png") + "'>" + $(obj).text
-() + "</a></div>");
+$("#logo").css ("background-image").replace ("logo.png", encodeURI($(obj).text ()) + ".png") + "'>" + "<p id='icontext'>" + $(obj).text() + "</p></a></div>");
 });
  }
  
@@ -54,7 +53,7 @@ $("#logo").css ("background-image").replace ("logo.png", encodeURI($(obj).text (
 			
 			$("#categoryList").append ("<div id='categoryicons'><a href='" + iconLinc + 
 			  "' style='background-image:" + 
-			$("#logo").css ("background-image").replace ("logo.png", encodeURI(iconText) + ".png") + "'>" + iconText + "</a></div>");
+			$("#logo").css ("background-image").replace ("logo.png", encodeURI(iconText) + ".png") + "'>" + "<p id='icontext'>" + iconText + "</p></a></div>");
 		}
 	}
 		/* - denied logic start
